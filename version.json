@@ -1,7 +1,6 @@
-
 {
-  "version": "2.0.74",
-  "versionCode": 20074,
-  "apkUrl": "https://github.com/gkevasi/BGK_Player/releases/download/v2.0.74/BGK_Player-2.0.74.apk",
-  "releaseNotes": "New favorites feature, favorite-only filter, search within favorites, instant filename search, file renaming and deletion, and 8 demo songs. New features and improvements in Greek and English."
+  "version": "2.0.75",
+  "versionCode": 20075,
+  "apkUrl": "https://github.com/gkevasi/BGK_Player/releases/download/v2.0.75/BGK_Player-2.0.75.apk",
+  "releaseNotes": "Improved compact search layout; search appears in the folder-title row without adding a row to the list area. Update check moved to the language and manual menu. Greek and English manuals updated."
 }
