@@ -1,7 +1,7 @@
 
 {
-  "version": "2.0.6",
-  "versionCode": 2006,
-  "apkUrl": "https://github.com/gkevasi/BGK_Player/releases/download/2.0.6/BGK_Player-2.0.6.apk",
-  "releaseNotes": "Νέα έκδοση με αυτόματο έλεγχο ενημερώσεων, ένδειξη προβληματικών τραγουδιών και υποστήριξη ανάγνωσης υποφακέλων."
+  "version": "2.0.74",
+  "versionCode": 20074,
+  "apkUrl": "https://github.com/gkevasi/BGK_Player/releases/download/v2.0.74/BGK_Player-2.0.74.apk",
+  "releaseNotes": "New favorites feature, favorite-only filter, search within favorites, instant filename search, file renaming and deletion, and 8 demo songs. New features and improvements in Greek and English."
 }
