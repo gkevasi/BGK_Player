@@ -1,6 +1,7 @@
 # BGK Player for Android Phone
 
 **Video and Music Player for Android**
+<img width="1199" height="1312" alt="logo" src="https://github.com/user-attachments/assets/6fba4ea0-22ba-437c-a72b-05d9c6687863" />
 
 BGK Player is a multimedia player designed to provide an easy, organized and enjoyable music and video playback experience.
 
